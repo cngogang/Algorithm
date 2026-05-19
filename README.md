@@ -23,7 +23,7 @@ Constraints:
 1 <= n <= 9
 
 Time complexity : O(N) = N!
-Space complexity : Optimized by using a char array to store the chessboard worstcase 91 bytes used.  O(N) = N.  
+Space complexity : Optimized by using a char array to store the chessboard worstcase 91 bytes used.  
 
  
 
